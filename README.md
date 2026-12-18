@@ -79,4 +79,3 @@ CI runs static checks, all unit/integration tests, an 80% coverage gate, a Docke
 - [Upstream attribution and changes](docs/upstream.md)
 - [Verified implementation report](docs/verification.md)
 
-Based on [Rumaisa Islam's inventory-management-flask](https://github.com/Rumaisas-islam/inventory-management-flask), MIT licensed, copyright © 2025 Rumaisa Islam. The upstream [LICENSE](LICENSE) is preserved unchanged. StockPilot AI modifications are documented in `docs/upstream.md`.
